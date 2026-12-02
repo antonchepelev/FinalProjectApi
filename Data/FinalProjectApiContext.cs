@@ -6,6 +6,8 @@ public class FinalProjectApiContext(DbContextOptions<FinalProjectApiContext> opt
     public DbSet<FinalProjectApi.Models.TeamMember> TeamMember { get; set; } = default!;
     public DbSet<FinalProjectApi.Models.FavoriteGame> FavoriteGame { get; set; } = default!;
 
+    public DbSet<FinalProjectApi.Models.FavoriteMovie> FavoriteMovie { get; set; } = default!;
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
