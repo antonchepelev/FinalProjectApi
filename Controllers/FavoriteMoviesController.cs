@@ -94,4 +94,3 @@ public class FavoriteMoviesController : ControllerBase
         return _context.FavoriteMovie.Any(e => e.Id == id);
     }
 }
-
