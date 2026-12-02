@@ -155,6 +155,58 @@ namespace FinalProjectApi.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("FavoriteMovie");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Director = "Matt Reeves",
+                            Genre = "Action",
+                            Rank = 1,
+                            Rating = 0.0,
+                            ReleaseYear = 2022,
+                            Title = "The Batman"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Director = "Larry Charles",
+                            Genre = "Comedy",
+                            Rank = 2,
+                            Rating = 0.0,
+                            ReleaseYear = 2012,
+                            Title = "The Dictator"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Director = "Ryan Coogler",
+                            Genre = "Action",
+                            Rank = 3,
+                            Rating = 0.0,
+                            ReleaseYear = 2018,
+                            Title = "Black Panther"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Director = "Michael Bay",
+                            Genre = "Science Fiction",
+                            Rank = 4,
+                            Rating = 0.0,
+                            ReleaseYear = 2011,
+                            Title = "Transformers: Dark of the Moon"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Director = "Bong Joon Ho",
+                            Genre = "Thriller",
+                            Rank = 5,
+                            Rating = 0.0,
+                            ReleaseYear = 2019,
+                            Title = "Parasite"
+                        });
                 });
 
             modelBuilder.Entity("FinalProjectApi.Models.TeamMember", b =>
