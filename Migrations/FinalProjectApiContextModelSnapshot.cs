@@ -193,6 +193,95 @@ namespace FinalProjectApi.Migrations
                         });
                 });
 
+            modelBuilder.Entity("FinalProjectApi.Models.FavoriteMovie", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Director")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Genre")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<int>("Rank")
+                        .HasColumnType("int");
+
+                    b.Property<double>("Rating")
+                        .HasColumnType("float");
+
+                    b.Property<int>("ReleaseYear")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("FavoriteMovie");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Director = "Matt Reeves",
+                            Genre = "Action",
+                            Rank = 1,
+                            Rating = 9.0,
+                            ReleaseYear = 2022,
+                            Title = "The Batman"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Director = "Larry Charles",
+                            Genre = "Comedy",
+                            Rank = 2,
+                            Rating = 8.5,
+                            ReleaseYear = 2012,
+                            Title = "The Dictator"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Director = "Ryan Coogler",
+                            Genre = "Action",
+                            Rank = 3,
+                            Rating = 8.5,
+                            ReleaseYear = 2018,
+                            Title = "Black Panther"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Director = "Michael Bay",
+                            Genre = "Science Fiction",
+                            Rank = 4,
+                            Rating = 8.0,
+                            ReleaseYear = 2011,
+                            Title = "Transformers: Dark of the Moon"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Director = "Bong Joon Ho",
+                            Genre = "Thriller",
+                            Rank = 5,
+                            Rating = 9.5,
+                            ReleaseYear = 2019,
+                            Title = "Parasite"
+                        });
+                });
+
             modelBuilder.Entity("FinalProjectApi.Models.TeamMember", b =>
                 {
                     b.Property<int>("Id")
