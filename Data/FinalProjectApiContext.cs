@@ -5,6 +5,7 @@ public class FinalProjectApiContext(DbContextOptions<FinalProjectApiContext> opt
 {
     public DbSet<FinalProjectApi.Models.TeamMember> TeamMember { get; set; } = default!;
     public DbSet<FinalProjectApi.Models.FavoriteGame> FavoriteGame { get; set; } = default!;
+    public DbSet<FinalProjectApi.Models.FavMusic> FavMusic { get; set; } = default!;
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -24,6 +25,14 @@ public class FinalProjectApiContext(DbContextOptions<FinalProjectApiContext> opt
             new FavoriteGame { Id = 4, Rank = 4, Title = "Overwatch", Genre = "Hero Shooter", HoursPlayed = 150, FavoriteCharacter = "Tracer", WhyILikeIt = "Fun precision characters" },
             new FavoriteGame { Id = 5, Rank = 5, Title = "Dead by Daylight", Genre = "Horror", HoursPlayed = 100, FavoriteCharacter = "Bill Overbeck", WhyILikeIt = "Love hate relationship" },
             new FavoriteGame { Id = 6, Rank = 6, Title = "Left 4 Dead", Genre = "Co-op Shooter", HoursPlayed = 80, FavoriteCharacter = "Bill Overbeck", WhyILikeIt = "Fun Horde Shooter" }
+        );
+
+        modelBuilder.Entity<FavMusic>().HasData(
+            new FavMusic { Id = 1, Title = "The Less I Know The Better", Artist = "Tame Impala", Length = 3.36, Genre = "Psychedelic Pop" },
+            new FavMusic { Id = 2, Title = "The Adults Are Talking", Artist = "The Strokes", Length = 4.08, Genre = "Indie Rock" },
+            new FavMusic { Id = 3, Title = "I Wanna Be Your Slave", Artist = "Måneskin", Length = 2.55, Genre = "Rock" },
+            new FavMusic { Id = 4, Title = "As It Was", Artist = "Harry Styles", Length = 2.47, Genre = "Pop" },
+            new FavMusic { Id = 5, Title = "Heat Waves", Artist = "Glass Animals", Length = 3.58, Genre = "Indie Pop" }
         );
     }
 }

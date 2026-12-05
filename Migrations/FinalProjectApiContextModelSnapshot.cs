@@ -21,6 +21,178 @@ namespace FinalProjectApi.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("FinalProjectApi.Models.FavMusic", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Artist")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<string>("Genre")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<double>("Length")
+                        .HasColumnType("float");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("FavMusic");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Artist = "Tame Impala",
+                            Genre = "Psychedelic Pop",
+                            Length = 3.3599999999999999,
+                            Title = "The Less I Know The Better"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Artist = "The Strokes",
+                            Genre = "Indie Rock",
+                            Length = 4.0800000000000001,
+                            Title = "The Adults Are Talking"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Artist = "Måneskin",
+                            Genre = "Rock",
+                            Length = 2.5499999999999998,
+                            Title = "I Wanna Be Your Slave"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Artist = "Harry Styles",
+                            Genre = "Pop",
+                            Length = 2.4700000000000002,
+                            Title = "As It Was"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Artist = "Glass Animals",
+                            Genre = "Indie Pop",
+                            Length = 3.5800000000000001,
+                            Title = "Heat Waves"
+                        });
+                });
+
+            modelBuilder.Entity("FinalProjectApi.Models.FavoriteGame", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("FavoriteCharacter")
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Genre")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<int>("HoursPlayed")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Rank")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("WhyILikeIt")
+                        .HasMaxLength(300)
+                        .HasColumnType("nvarchar(300)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("FavoriteGame");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            FavoriteCharacter = "Scout",
+                            Genre = "FPS",
+                            HoursPlayed = 500,
+                            Rank = 1,
+                            Title = "Team Fortress 2",
+                            WhyILikeIt = "Very goofy and casual fun"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            FavoriteCharacter = "John Marston",
+                            Genre = "Action Adventure",
+                            HoursPlayed = 300,
+                            Rank = 2,
+                            Title = "Red Dead Redemption",
+                            WhyILikeIt = "Great story and open world"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            FavoriteCharacter = "Steve",
+                            Genre = "Sandbox",
+                            HoursPlayed = 200,
+                            Rank = 3,
+                            Title = "Minecraft",
+                            WhyILikeIt = "Love modding it"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            FavoriteCharacter = "Tracer",
+                            Genre = "Hero Shooter",
+                            HoursPlayed = 150,
+                            Rank = 4,
+                            Title = "Overwatch",
+                            WhyILikeIt = "Fun precision characters"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            FavoriteCharacter = "Bill Overbeck",
+                            Genre = "Horror",
+                            HoursPlayed = 100,
+                            Rank = 5,
+                            Title = "Dead by Daylight",
+                            WhyILikeIt = "Love hate relationship"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            FavoriteCharacter = "Bill Overbeck",
+                            Genre = "Co-op Shooter",
+                            HoursPlayed = 80,
+                            Rank = 6,
+                            Title = "Left 4 Dead",
+                            WhyILikeIt = "Fun Horde Shooter"
+                        });
+                });
+
             modelBuilder.Entity("FinalProjectApi.Models.TeamMember", b =>
                 {
                     b.Property<int>("Id")
