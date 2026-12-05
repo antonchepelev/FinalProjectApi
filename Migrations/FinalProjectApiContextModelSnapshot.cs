@@ -163,7 +163,7 @@ namespace FinalProjectApi.Migrations
                             Director = "Matt Reeves",
                             Genre = "Action",
                             Rank = 1,
-                            Rating = 0.0,
+                            Rating = 9.0,
                             ReleaseYear = 2022,
                             Title = "The Batman"
                         },
@@ -173,7 +173,7 @@ namespace FinalProjectApi.Migrations
                             Director = "Larry Charles",
                             Genre = "Comedy",
                             Rank = 2,
-                            Rating = 0.0,
+                            Rating = 8.5,
                             ReleaseYear = 2012,
                             Title = "The Dictator"
                         },
@@ -183,7 +183,7 @@ namespace FinalProjectApi.Migrations
                             Director = "Ryan Coogler",
                             Genre = "Action",
                             Rank = 3,
-                            Rating = 0.0,
+                            Rating = 8.5,
                             ReleaseYear = 2018,
                             Title = "Black Panther"
                         },
@@ -193,7 +193,7 @@ namespace FinalProjectApi.Migrations
                             Director = "Michael Bay",
                             Genre = "Science Fiction",
                             Rank = 4,
-                            Rating = 0.0,
+                            Rating = 8.0,
                             ReleaseYear = 2011,
                             Title = "Transformers: Dark of the Moon"
                         },
@@ -203,7 +203,7 @@ namespace FinalProjectApi.Migrations
                             Director = "Bong Joon Ho",
                             Genre = "Thriller",
                             Rank = 5,
-                            Rating = 0.0,
+                            Rating = 9.5,
                             ReleaseYear = 2019,
                             Title = "Parasite"
                         });
