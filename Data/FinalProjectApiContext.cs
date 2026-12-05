@@ -35,6 +35,8 @@ public class FinalProjectApiContext(DbContextOptions<FinalProjectApiContext> opt
             new FavMusic { Id = 3, Title = "I Wanna Be Your Slave", Artist = "Måneskin", Length = 2.55, Genre = "Rock" },
             new FavMusic { Id = 4, Title = "As It Was", Artist = "Harry Styles", Length = 2.47, Genre = "Pop" },
             new FavMusic { Id = 5, Title = "Heat Waves", Artist = "Glass Animals", Length = 3.58, Genre = "Indie Pop" }
+        );
+
         modelBuilder.Entity<FavoriteMovie>().HasData(
             new FavoriteMovie { Id = 1, Rank = 1, Title = "The Batman", Genre = "Action", Director = "Matt Reeves", ReleaseYear = 2022, Rating = 9.0 },
             new FavoriteMovie { Id = 2, Rank = 2, Title = "The Dictator", Genre = "Comedy", Director = "Larry Charles", ReleaseYear = 2012, Rating = 8.5 },
