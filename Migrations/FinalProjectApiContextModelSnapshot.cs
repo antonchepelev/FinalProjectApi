@@ -21,6 +21,79 @@ namespace FinalProjectApi.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("FinalProjectApi.Models.FavMusic", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Artist")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<string>("Genre")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<double>("Length")
+                        .HasColumnType("float");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("FavMusic");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Artist = "Tame Impala",
+                            Genre = "Psychedelic Pop",
+                            Length = 3.3599999999999999,
+                            Title = "The Less I Know The Better"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Artist = "The Strokes",
+                            Genre = "Indie Rock",
+                            Length = 4.0800000000000001,
+                            Title = "The Adults Are Talking"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Artist = "Måneskin",
+                            Genre = "Rock",
+                            Length = 2.5499999999999998,
+                            Title = "I Wanna Be Your Slave"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Artist = "Harry Styles",
+                            Genre = "Pop",
+                            Length = 2.4700000000000002,
+                            Title = "As It Was"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Artist = "Glass Animals",
+                            Genre = "Indie Pop",
+                            Length = 3.5800000000000001,
+                            Title = "Heat Waves"
+                        });
+                });
+
             modelBuilder.Entity("FinalProjectApi.Models.FavoriteGame", b =>
                 {
                     b.Property<int>("Id")
