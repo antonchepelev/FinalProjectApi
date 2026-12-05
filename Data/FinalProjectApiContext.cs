@@ -6,6 +6,8 @@ public class FinalProjectApiContext(DbContextOptions<FinalProjectApiContext> opt
     public DbSet<FinalProjectApi.Models.TeamMember> TeamMember { get; set; } = default!;
     public DbSet<FinalProjectApi.Models.FavoriteGame> FavoriteGame { get; set; } = default!;
 
+    public DbSet<FinalProjectApi.Models.FavoriteMovie> FavoriteMovie { get; set; } = default!;
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
@@ -24,6 +26,14 @@ public class FinalProjectApiContext(DbContextOptions<FinalProjectApiContext> opt
             new FavoriteGame { Id = 4, Rank = 4, Title = "Overwatch", Genre = "Hero Shooter", HoursPlayed = 150, FavoriteCharacter = "Tracer", WhyILikeIt = "Fun precision characters" },
             new FavoriteGame { Id = 5, Rank = 5, Title = "Dead by Daylight", Genre = "Horror", HoursPlayed = 100, FavoriteCharacter = "Bill Overbeck", WhyILikeIt = "Love hate relationship" },
             new FavoriteGame { Id = 6, Rank = 6, Title = "Left 4 Dead", Genre = "Co-op Shooter", HoursPlayed = 80, FavoriteCharacter = "Bill Overbeck", WhyILikeIt = "Fun Horde Shooter" }
+        );
+
+        modelBuilder.Entity<FavoriteMovie>().HasData(
+            new FavoriteMovie { Id = 1, Rank = 1, Title = "The Batman", Genre = "Action", Director = "Matt Reeves", ReleaseYear = 2022, Rating = 9.0 },
+            new FavoriteMovie { Id = 2, Rank = 2, Title = "The Dictator", Genre = "Comedy", Director = "Larry Charles", ReleaseYear = 2012, Rating = 8.5 },
+            new FavoriteMovie { Id = 3, Rank = 3, Title = "Black Panther", Genre = "Action", Director = "Ryan Coogler", ReleaseYear = 2018, Rating = 8.5 },
+            new FavoriteMovie { Id = 4, Rank = 4, Title = "Transformers: Dark of the Moon", Genre = "Science Fiction", Director = "Michael Bay", ReleaseYear = 2011, Rating = 8.0 },
+            new FavoriteMovie { Id = 5, Rank = 5, Title = "Parasite", Genre = "Thriller", Director = "Bong Joon Ho", ReleaseYear = 2019, Rating = 9.5 }
         );
     }
 }
