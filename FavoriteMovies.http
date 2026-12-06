@@ -1,0 +1,38 @@
+@FinalProjectApi_HostAddress = http://localhost:5000
+
+### Get the first five favorite movies
+GET {{FinalProjectApi_HostAddress}}/api/FavoriteMovies
+Accept: application/json
+
+### Add a movie (replace the example with your own favorite)
+POST {{FinalProjectApi_HostAddress}}/api/FavoriteMovies
+Content-Type: application/json
+
+{
+  "rank": 1,
+  "title": "Example Movie",
+  "genre": "Drama",
+  "director": "Example Director",
+  "releaseYear": 2020,
+  "rating": 8.5
+}
+
+### Get one movie (use the ID returned by POST)
+GET {{FinalProjectApi_HostAddress}}/api/FavoriteMovies/1
+
+### Update a movie
+PUT {{FinalProjectApi_HostAddress}}/api/FavoriteMovies/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "rank": 1,
+  "title": "Updated Movie",
+  "genre": "Drama",
+  "director": "Example Director",
+  "releaseYear": 2020,
+  "rating": 9
+}
+
+### Delete a movie
+DELETE {{FinalProjectApi_HostAddress}}/api/FavoriteMovies/1
